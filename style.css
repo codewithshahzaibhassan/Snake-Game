@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* root variable start  */
+:root {
+    --background-primary-color: rgb(33, 30, 30);
+    /* font color  */
+    --primary-font-color: white;
+    /* start padding */
+    --space-sm: 10px;
+    --space-m: 20px;
+    --space-lg: 30px;
+    --space-xlg: 40px;
+
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-primary-color);
+    color: var(--primary-font-color);
+    overflow: hidden;
+}
+
+/* start modal section  */
+.modall {
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.089);
+    backdrop-filter: blur(5px);
+}
+
+.modall .start-game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.modall .btn {
+    background-color: white;
+    color: black;
+    margin: var(--space-m);
+    padding: var(--space-m) var(--space-lg);
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: 50px;
+    text-align: center;
+    transition: all .3s ease;
+}
+
+.modall .btn:hover {
+    transform: scale(1.1);
+}
+
+.modall h1 {
+    font-size: 50px;
+}
+
+.restart-game {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* End modall   */
+
+section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.infos {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-m);
+}
+
+.board {
+    border: 1px solid rgba(255, 255, 255, 0.055);
+    flex-grow: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(80px, 1fr));
+    grid-template-rows: repeat(auto-fill, minmax(80px, 1fr));
+}
+
+/* .block {
+    border: 1px solid rgba(87, 82, 82, 0.144);
+} */
+
+.fill {
+    background-color: White;
+    border: 1px solid rgba(12, 12, 12, 0.103);
+    transition: all .3s linear;
+    color: black;
+}
+
+.food {
+    background-color: greenyellow;
+    border-radius: 50%;
+    transition: all .3s linear;
+    color: black;
+}
+
+;
